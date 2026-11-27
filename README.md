@@ -11,8 +11,8 @@ A simple macOS app for DJs: clean up track names and tags, set hot cues, find BP
 - Requires macOS 14 Sonoma or later on an Apple Silicon Mac (M1 or newer)
 
 #### Installing
-1. Download `DJ-Track-Manager-…-macOS-AppleSilicon.zip` from the latest release and unzip it.
-2. Move **DJ Track Manager.app** to your Applications folder.
+1. Download `DJ-Track-Manager-…-macOS-AppleSilicon.dmg` from the latest release and open it.
+2. Drag **DJ Track Manager** into the Applications folder in the window that opens.
 3. The app isn't notarized by Apple yet, so the first launch is blocked: open it once, then go to
    **System Settings → Privacy & Security** and click **Open Anyway**. After that it opens normally.
 
